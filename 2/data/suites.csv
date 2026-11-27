@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1791","Testing user: standard_user","","2026-11-27","passed","2026-11-27","","Youverify CI Stability Suite","",""
+"","1754","should find a product and complete checkout using fixture data","","2026-11-27","passed","2026-11-27","","Specific Product Search & Checkout","",""
+"","696","Testing user: locked_out_user","","2026-11-27","passed","2026-11-27","","Youverify CI Stability Suite","",""
+"","4800","should find the Bolt T-Shirt and complete checkout","","2026-01-21","passed","2026-01-21","","Specific Product Search & Checkout","",""
+"","651","Testing user: problem_user","","2026-11-27","passed","2026-11-27","","Youverify CI Stability Suite","",""
+"","6633","Testing user: performance_glitch_user","","2026-11-27","passed","2026-11-27","","Youverify CI Stability Suite","",""
