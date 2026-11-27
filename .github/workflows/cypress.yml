@@ -49,7 +49,7 @@ jobs:
         run: |
           echo "### Test Execution Complete 🚀" >> $GITHUB_STEP_SUMMARY
           echo "Detailed interactive reports and historical trends are available below:" >> $GITHUB_STEP_SUMMARY
-          echo "- 🌐 [View Live Allure Report](https://deji2443.github.io/YouVerifyTask/)" >> $GITHUB_STEP_SUMMARY
+          echo "- 🌐 [View Live Allure Report](https://deji2443.github.io/QATask/)" >> $GITHUB_STEP_SUMMARY
           echo "- 📂 Download Artifacts below for offline API & UI reports." >> $GITHUB_STEP_SUMMARY
 
       # --- TASK 2: POSTMAN API TESTS ---
